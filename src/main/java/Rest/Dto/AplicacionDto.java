@@ -10,13 +10,13 @@ public class AplicacionDto {
     private String categoria;
     private String lenguajePrincipal;
     private String lenguajeSecundario;
-    private boolean usaBd;
-    private boolean requiereConexionRed;
+    private String usaBd;
+    private String requiereConexionRed;
     private int numBits;
     private String sistemaOperativo;
     private String requisitosHardware;
     private String licencia;
-    private double precio;
+    private double  precio;
     private String descripcion;
     private String web;
     private String correo;
