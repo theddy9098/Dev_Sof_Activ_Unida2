@@ -7,8 +7,10 @@ import org.springframework.stereotype.Component;
 @Component
 
 public class AplicacionMapper {
+    
     public Aplicacion toDomain(AplicacionDto dto) {
         return new Aplicacion(
+                null,
                 dto.getNombre(),
                 dto.getProveedor(),
                 dto.getCategoria(),
@@ -30,6 +32,7 @@ public class AplicacionMapper {
 
     public AplicacionDto toDto(Aplicacion aplicacion) {
         AplicacionDto dto = new AplicacionDto();
+        dto.setId(aplicacion.getId());
         dto.setNombre(aplicacion.getNombre());
         dto.setProveedor(aplicacion.getProveedor());
         dto.setCategoria(aplicacion.getCategoria());

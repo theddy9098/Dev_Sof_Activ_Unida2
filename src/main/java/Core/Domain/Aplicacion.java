@@ -9,6 +9,7 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 
 public class Aplicacion {
+    private Long id;
     private String nombre;
     private String proveedor;
     private String categoria;
@@ -20,10 +21,9 @@ public class Aplicacion {
     private String sistemaOperativo;
     private String requisitosHardware;
     private String licencia;
-    private double  precio;
+    private double precio;
     private String descripcion;
     private String web;
     private String correo;
     private double tamanoInstalador;
-
 }
